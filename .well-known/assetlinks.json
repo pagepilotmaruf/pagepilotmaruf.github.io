@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.pagepilotmaruf.commandbox",
+        "sha256_cert_fingerprints": ["59:56:24:3F:A4:40:8A:C9:64:3F:B0:CB:08:DB:9E:0F:B0:C8:A0:9E:52:9E:AA:C3:FE:1E:FE:65:3D:FE:C2:77"]
+      }
+    }]
